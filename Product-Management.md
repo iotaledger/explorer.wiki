@@ -12,7 +12,7 @@
 | E00.M0 | [Project Maintainance](https://github.com/iotaledger/explorer/milestone/4)       | continuous     |     | E00 - Backlog |
 | E00.M1 | [Legacy Networks Backlog](https://github.com/iotaledger/explorer/milestone/5)    | continuous     |     | E00 - Backlog |
 | E00.M2 | [Chrysalis Networks Backlog](https://github.com/iotaledger/explorer/milestone/6) | continuous     |     | E00 - Backlog |
-| E00.M3 | [Stardust Networks Backlog](https://github.com/iotaledger/firefly/milestone/58)  | continuous     |     | E00 - Backlog |
+| E00.M3 | [Stardust Networks Backlog](https://github.com/iotaledger/explorer/milestone/7)  | continuous     |     | E00 - Backlog |
 | E00.M4 | [Nova Networks Backlog](https://github.com/iotaledger/explorer/milestone/8)      | continuous     |     | E00 - Backlog |
 |        |                                                                                  |                |     |               |
 | E01.M1 | [Enable Nova Public Testnet](https://github.com/iotaledger/explorer/milestone/9) | in development |     | E01 - Nova    |
