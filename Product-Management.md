@@ -17,4 +17,5 @@
 |        |                                                                                  |                |     |               |
 | E01.M1 | [Enable Nova Public Testnet](https://github.com/iotaledger/explorer/milestone/9) | in development |     | E01 - Nova    |
 | E01.M2 | [Nova Visualizer](https://github.com/iotaledger/explorer/milestone/10)           | in development |     | E01 - Nova    |
-| E01.M3 | [Enable Shimmer Nova](https://github.com/iotaledger/explorer/milestone/11)       | backlog        |     | E01 - Nova    |
+| E01.M3 | [Attacks Visualizer](https://github.com/iotaledger/explorer/milestone/12)        | in development |     | E01 - Nova    |
+| E01.M4 | [Enable Shimmer Nova](https://github.com/iotaledger/explorer/milestone/11)       | backlog        |     | E01 - Nova    |
